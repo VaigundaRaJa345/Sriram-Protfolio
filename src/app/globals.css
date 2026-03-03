@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --background: #121212;
+  --background: #000000;
   --foreground: #f8f9fa;
   --primary: #ff6b6b;
   --paper: #f0f0f0;
-  --deep-charcoal: #121212;
+  --deep-charcoal: #000000;
 }
 
 @theme inline {
@@ -39,16 +39,47 @@ body {
 }
 
 @keyframes grain {
-  0%, 100% { transform:translate(0, 0) }
-  10% { transform:translate(-5%, -10%) }
-  20% { transform:translate(-15%, 5%) }
-  30% { transform:translate(7%, -25%) }
-  40% { transform:translate(-5%, 25%) }
-  50% { transform:translate(-15%, 10%) }
-  60% { transform:translate(15%, 0%) }
-  70% { transform:translate(0%, 15%) }
-  80% { transform:translate(3%, 35%) }
-  90% { transform:translate(-10%, 10%) }
+
+  0%,
+  100% {
+    transform: translate(0, 0)
+  }
+
+  10% {
+    transform: translate(-5%, -10%)
+  }
+
+  20% {
+    transform: translate(-15%, 5%)
+  }
+
+  30% {
+    transform: translate(7%, -25%)
+  }
+
+  40% {
+    transform: translate(-5%, 25%)
+  }
+
+  50% {
+    transform: translate(-15%, 10%)
+  }
+
+  60% {
+    transform: translate(15%, 0%)
+  }
+
+  70% {
+    transform: translate(0%, 15%)
+  }
+
+  80% {
+    transform: translate(3%, 35%)
+  }
+
+  90% {
+    transform: translate(-10%, 10%)
+  }
 }
 
 .ripped-paper-top {
@@ -68,12 +99,21 @@ body {
   background-color: rgba(255, 255, 255, 0.3);
   backdrop-filter: blur(2px);
   transform: rotate(-15deg);
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   opacity: 0.8;
 }
 
-.tape-top-left { top: -10px; left: -10px; transform: rotate(-45deg); }
-.tape-top-right { top: -10px; right: -10px; transform: rotate(45deg); }
+.tape-top-left {
+  top: -10px;
+  left: -10px;
+  transform: rotate(-45deg);
+}
+
+.tape-top-right {
+  top: -10px;
+  right: -10px;
+  transform: rotate(45deg);
+}
 
 .grid-bg {
   background-image: radial-gradient(circle, #333 1px, transparent 1px);

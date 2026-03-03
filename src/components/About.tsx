@@ -6,7 +6,7 @@ const softSkills = ["Problem Solving", "Creative Thinking", "Visual Communicatio
 
 export default function About() {
     return (
-        <section className="py-24 bg-paper text-charcoal relative overflow-hidden">
+        <section id="about" className="py-24 bg-[#0a0a0a] text-white relative overflow-hidden border-y border-white/5">
             <div className="container mx-auto px-6">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
                     <div>

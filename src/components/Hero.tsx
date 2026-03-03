@@ -6,13 +6,6 @@ import Image from "next/image";
 export default function Hero() {
     return (
         <section className="relative min-h-screen flex flex-col items-center justify-center pt-20 overflow-hidden">
-            {/* Ripped Paper Header */}
-            <div className="absolute top-0 left-0 w-full h-32 bg-paper ripped-paper-bottom z-10 flex items-center justify-center">
-                <h2 className="text-charcoal font-handwritten text-3xl font-bold tracking-widest uppercase">
-                    Digital Scrapbook v1.0
-                </h2>
-            </div>
-
             <div className="container mx-auto px-6 flex flex-col items-center">
                 <motion.div
                     initial={{ y: -500, rotate: -10, opacity: 0 }}
@@ -29,12 +22,12 @@ export default function Hero() {
                     <div className="tape tape-top-left bg-blue-400/30" />
                     <div className="tape tape-top-right bg-yellow-400/30" />
 
-                    <div className="relative w-64 h-80 overflow-hidden bg-gray-100">
+                    <div className="relative w-64 h-96 overflow-hidden bg-gray-100">
                         <Image
-                            src="/sriram.png"
+                            src="/sriram.jpg"
                             alt="Sriram"
                             fill
-                            className="object-cover"
+                            className="object-cover object-top"
                             priority
                         />
                         {/* Digital Sticker */}

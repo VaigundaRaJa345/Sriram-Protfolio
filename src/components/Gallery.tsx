@@ -25,13 +25,13 @@ const projects = [
         description: "Premium automotive sales dashboard and mobile app.",
         image: "/car.png",
         link: "https://www.figma.com/proto/kVEkEwEvxckTeYw8qcLhb3/car-sall?node-id=1-2&t=0du67WIDGE3n526x-1",
-        color: "bg-purple-50"
+        color: "bg-[#1a1a1a]"
     }
 ];
 
 export default function Gallery() {
     return (
-        <section className="py-24 bg-charcoal">
+        <section id="works" className="py-24 bg-charcoal">
             <div className="container mx-auto px-6">
                 <h2 className="text-5xl font-black mb-16 italic text-center">
                     SELECTED <span className="text-primary italic">WORKS</span>
